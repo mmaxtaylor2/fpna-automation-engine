@@ -9,6 +9,13 @@ Automates the monthly FP&A close workflow by ingesting actuals and budget data, 
 - Generates management commentary using Claude AI structured for monthly business review decks
 - Exports full variance report and summary metrics as CSV
 
+## Results at a Glance
+
+![EBITDA variance by P&L line](assets/ebitda_bridge_by_line.svg)
+
+- On the sample data, Jan–Apr EBITDA came in **$58K below budget**
+- A **$43K revenue shortfall** and **$21K of S&M overspend** drove the miss, partly offset by $13K of COGS savings
+
 ## Why It Matters
 FP&A teams spend the first week of every month doing the same manual work — pulling actuals, comparing to budget, building variance tables, then writing commentary explaining what happened. This tool automates that entire workflow. Drop in two files and in under 60 seconds you have a complete variance analysis and a draft management commentary paragraph ready for the CFO deck.
 
